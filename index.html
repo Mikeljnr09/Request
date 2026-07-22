@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Serious Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1f1c2c, #928dab); /* serious dark gradient */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+      width: 420px;
+      backdrop-filter: blur(8px); /* glass effect */
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      color: #fff;
+      font-size: 26px;
+    }
+
+    p {
+      color: #ddd;
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background-color: #007BFF;
+      color: white;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    /* Fun page */
+    .funPage {
+      display: none;
+      text-align: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+      padding: 50px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      width: 500px;
+      color: #333;
+      font-size: 22px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .funPage h1 {
+      font-size: 32px;
+      color: #fff;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+    .funPage p {
+      font-size: 20px;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Serious looking page -->
+  <div class="container" id="seriousPage">
+    <h1>Important Notice</h1>
+    <p>Please click the button below to proceed to the next page.</p>
+    <button id="proceedBtn">Proceed</button>
+  </div>
+
+  <!-- Fun surprise page -->
+  <div class="funPage" id="funPage">
+    <h1><i>Welcome😍</i></h1>
+    <p><strong>HAVE YOU READ YOUR BIBLE TODAY?</strong></p>
+  </div>
+
+  <script>
+    const proceedBtn = document.getElementById("proceedBtn");
+    const seriousPage = document.getElementById("seriousPage");
+    const funPage = document.getElementById("funPage");
+
+    proceedBtn.addEventListener("click", () => {
+      seriousPage.style.display = "none";
+      funPage.style.display = "block";
+    });
+  </script>
+</body>
+</html>
